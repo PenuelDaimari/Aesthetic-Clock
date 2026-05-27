@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aesthetic Clock</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Theme Toggle -->
+
+    <div class="theme-container">
+      <div class="theme-toggle" id="themeToggle">
+        <span class="toggle-text text-on">ON</span>
+        <div class="dial"></div>
+        <span class="toggle-text text-off">OFF</span>
+      </div>
+
+      <p class="theme-text">Dark Mode</p>
+    </div>
+
+    <div class="container">
+      <!-- Clock -->
+      <div class="clock-card">
+        <h1 class="time" id="time">00:00:00</h1>
+
+        <p class="date" id="date">Monday, January 1</p>
+
+        <button class="format-btn" id="formatBtn">Switch to 12H</button>
+      </div>
+
+      <!-- Stopwatch -->
+      <div class="stopwatch-card">
+        <h2>Stopwatch</h2>
+
+        <h1 id="stopwatch">00:00:00</h1>
+
+        <div class="buttons">
+          <button id="startSW">Start</button>
+          <button id="stopSW">Stop</button>
+          <button id="resetSW">Reset</button>
+        </div>
+      </div>
+
+      <!-- Timer -->
+      <div class="timer-card">
+        <h2>Timer</h2>
+
+        <div class="timer-inputs">
+          <input type="number" id="hoursInput" placeholder="HH" min="0" />
+
+          <input
+            type="number"
+            id="minutesInput"
+            placeholder="MM"
+            min="0"
+            max="59"
+          />
+
+          <input
+            type="number"
+            id="secondsInput"
+            placeholder="SS"
+            min="0"
+            max="59"
+          />
+        </div>
+
+        <h1 id="timerDisplay">00:00:00</h1>
+
+        <div class="buttons">
+          <button id="startTimer">Start</button>
+          <button id="resetTimer">Reset</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
